@@ -1,0 +1,16 @@
+# Python sanal ortamlar
+.venv/
+.venv312/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Ortam / gizli dosyalar
+.env
+
+# İşletim sistemi
+Thumbs.db
+.DS_Store
+
+# Log dosyaları (isteğe bağlı - gerekirse kaldır)
+# fire_log.csv
